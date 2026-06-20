@@ -1,0 +1,312 @@
+{
+	"name": "ES_CekPintu",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 166652651825061
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 851416178316516,
+					"parameters": {
+						"variable": "PlayerX",
+						"comparison": 1,
+						"value": "0"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "Player",
+					"sid": 744053272554806,
+					"parameters": {
+						"x": "0",
+						"y": "0"
+					}
+				}
+			],
+			"sid": 658390487365619,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 189876591229436,
+							"parameters": {
+								"variable": "KeyTotal",
+								"comparison": 5,
+								"value": "3"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-text",
+							"objectClass": "Text_Hasil",
+							"sid": 815098847337174,
+							"parameters": {
+								"text": "\"Sealamat Anda Berhasil Menyelesaikan Mengumpulkan Kunci,\nKembali Ke Opening Atau Lanjut Bermain\" "
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Main_Lagi",
+							"sid": 732947199134124,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "cekPintu2",
+							"sid": 607628467843243,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						}
+					],
+					"sid": 133922248701097
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "else",
+							"objectClass": "System",
+							"sid": 737324229388289
+						}
+					],
+					"actions": [
+						{
+							"id": "set-text",
+							"objectClass": "Text_Hasil",
+							"sid": 261942866221258,
+							"parameters": {
+								"text": "\"Kunci Belum Mencukupi, Silahkan Melanjutkan Untuk Menjawab Pertanyaan Lagi\" "
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "KembaliOpening",
+							"sid": 157533334315456,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "cekPintu1",
+							"sid": 335859948381463,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						}
+					],
+					"sid": 200234923509724
+				}
+			]
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 683476045803396,
+					"parameters": {
+						"object": "Main_Lagi",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 692143319688411,
+					"parameters": {
+						"variable": "isAtDoor",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 483770209659151,
+					"parameters": {
+						"variable": "PlayerX",
+						"value": "PlayerX + 60"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 359172092841091,
+					"parameters": {
+						"variable": "PlayerY",
+						"value": "PlayerY + 60"
+					}
+				},
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 190676963450376,
+					"parameters": {
+						"layout": "Labirin"
+					}
+				}
+			],
+			"sid": 241344875369088
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 869466341867976,
+					"parameters": {
+						"object": "KembaliOpening",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 526876015705500,
+					"parameters": {
+						"variable": "KeyTotal",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 106208518108344,
+					"parameters": {
+						"variable": "Score",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 902579903150486,
+					"parameters": {
+						"variable": "TotalScore",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 986304171329376,
+					"parameters": {
+						"variable": "Quiz1_Done",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 975128691094191,
+					"parameters": {
+						"variable": "Quiz2_Done",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 900573628893061,
+					"parameters": {
+						"variable": "Quiz3_Done",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 728581966536365,
+					"parameters": {
+						"variable": "Quiz1_Used",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 492234694500330,
+					"parameters": {
+						"variable": "Quiz2_Used",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 217294326986756,
+					"parameters": {
+						"variable": "Quiz3_Used",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 134854414268941,
+					"parameters": {
+						"variable": "isAtDoor",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 216907684381485,
+					"parameters": {
+						"variable": "PlayerX",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 245630544649421,
+					"parameters": {
+						"variable": "PlayerY",
+						"value": "0"
+					}
+				},
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 194083711877807,
+					"parameters": {
+						"layout": "Opening"
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 818799806742286,
+					"parameters": {
+						"tag": "\"BGM\""
+					}
+				}
+			],
+			"sid": 165646800182882
+		}
+	],
+	"sid": 797456977438040
+}

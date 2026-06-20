@@ -1,0 +1,60 @@
+{
+	"name": "Btn_Hasil",
+	"plugin-id": "Sprite",
+	"sid": 954052935962381,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 117,
+						"height": 37,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 1327883,
+						"collisionPoly": {
+							"points": [
+								0.1137855579868709,
+								0,
+								0.9212253829321663,
+								0.035211267605633804,
+								0.9562363238512035,
+								0.09859154929577464,
+								0.9781181619256017,
+								0.823943661971831,
+								0.9584245076586433,
+								0.8943661971830986,
+								0.8708971553610503,
+								1,
+								0.05032822757111598,
+								0.9366197183098591,
+								0.045951859956236324,
+								0.07042253521126761
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 266696503422298,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -1,0 +1,41 @@
+{
+	"name": "Menu_Tutuorial",
+	"events": [
+		{
+			"eventType": "variable",
+			"name": "Tutorial_Index",
+			"type": "number",
+			"initialValue": "1",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 102744560202477
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 347744383155061,
+					"parameters": {
+						"object": "Next",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 655630506477995,
+					"parameters": {
+						"layout": "Tutorial2"
+					}
+				}
+			],
+			"sid": 469431893879180
+		}
+	],
+	"sid": 381029365238311
+}

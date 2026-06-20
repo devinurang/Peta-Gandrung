@@ -1,0 +1,53 @@
+{
+	"name": "Menu_Tutorial4",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 903981218045241,
+					"parameters": {
+						"object": "Next",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 938078389210463,
+					"parameters": {
+						"layout": "Labirin"
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 601262701364389,
+					"parameters": {
+						"tag": "\"opening\""
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 800225818137780,
+					"parameters": {
+						"audio-file": {
+							"path": "Bgm_Main"
+						},
+						"loop": "looping",
+						"volume": "25",
+						"stereo-pan": "0",
+						"tag-optional": "\"BGM\""
+					}
+				}
+			],
+			"sid": 296008716827706
+		}
+	],
+	"sid": 230777339043899
+}

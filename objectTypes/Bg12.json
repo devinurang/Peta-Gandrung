@@ -1,0 +1,54 @@
+{
+	"name": "Bg12",
+	"plugin-id": "Sprite",
+	"sid": 648071818434472,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 516,
+						"height": 188,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 4297719,
+						"collisionPoly": {
+							"points": [
+								1,
+								0.07446808510638298,
+								1,
+								1,
+								0,
+								1,
+								0.001937984496124031,
+								0.31382978723404253,
+								0.06201550387596899,
+								0.2127659574468085
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 500033661164648,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

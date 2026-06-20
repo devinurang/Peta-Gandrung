@@ -1,0 +1,509 @@
+{
+	"projectFormatVersion": 1,
+	"savedWithRelease": 48703,
+	"name": "Final Peta Gandrung",
+	"runtime": "c3",
+	"useWorker": "auto",
+	"bundleAddons": false,
+	"usedAddons": [
+		{
+			"type": "plugin",
+			"id": "Arr",
+			"name": "Array",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Audio",
+			"name": "Audio",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Browser",
+			"name": "Browser",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "SVGPicture",
+			"name": "SVG Picture",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Sprite",
+			"name": "Sprite",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Text",
+			"name": "Text",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "TiledBg",
+			"name": "Tiled Background",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Touch",
+			"name": "Touch",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "EightDir",
+			"name": "8 Direction",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Follow",
+			"name": "Follow",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "scrollto",
+			"name": "Scroll To",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "solid",
+			"name": "Solid",
+			"author": "Scirra",
+			"bundled": false
+		}
+	],
+	"uniqueId": "962qt2w7s70",
+	"objectTypes": {
+		"items": [
+			"bg1",
+			"Layer",
+			"Group",
+			"Group2",
+			"Group3",
+			"Group4",
+			"janur1",
+			"janur2",
+			"JUDUL",
+			"Btn_Mulai",
+			"Sprite19",
+			"Group5",
+			"Next",
+			"Text",
+			"Group6",
+			"Group7",
+			"Group8",
+			"Group9",
+			"ainidiam",
+			"sangoktalk",
+			"textbox1",
+			"textbox2",
+			"ainitalk",
+			"sangokdiam",
+			"Btn_A",
+			"Btn_B",
+			"Btn_C",
+			"Btn_D",
+			"Key",
+			"Player",
+			"BGLab2",
+			"pintu",
+			"Ikon_Npc1",
+			"Ikon_Npc2",
+			"Ikon_Npc3",
+			"Ikon_Quiz1",
+			"Ikon_Quiz2",
+			"Ikon_Quiz3",
+			"Maps",
+			"Group10",
+			"pintu2",
+			"bg2",
+			"Sprite2",
+			"Group11",
+			"Berhasil_keluar",
+			"Touch",
+			"Audio",
+			"Browser",
+			"Text_A",
+			"Text_B",
+			"Text_C",
+			"Text_D",
+			"Text_Soal",
+			"Text_Hasil",
+			"QuizData",
+			"Group13",
+			"KembaliOpening",
+			"Main_Lagi",
+			"cekPintu1",
+			"cekPintu2",
+			"BENAR",
+			"SALAH",
+			"KARAKTERSEBLANGKALAH",
+			"Text2",
+			"ulang",
+			"home",
+			"kunci_belum_cukup"
+		],
+		"subfolders": []
+	},
+	"functionsName": "Functions",
+	"autosaveData": null,
+	"containers": [],
+	"families": {
+		"items": [],
+		"subfolders": []
+	},
+	"layouts": {
+		"items": [
+			"Opening",
+			"Tutorial",
+			"Npc11",
+			"Layout_Quiz",
+			"Cek_Pintu",
+			"Labirin",
+			"Tutorial2",
+			"Tutorial3",
+			"Tutorial4",
+			"Npc12",
+			"Npc13",
+			"Npc14",
+			"Npc21",
+			"Npc22",
+			"Npc23",
+			"Npc24",
+			"Npc31",
+			"Npc32",
+			"Npc33",
+			"Npc34",
+			"Cek_Benar",
+			"Cek_Salah",
+			"Coba_Lagi"
+		],
+		"subfolders": []
+	},
+	"eventSheets": {
+		"items": [
+			"Menu_Opening",
+			"Menu_Tutorial",
+			"Npc11",
+			"ES_Quiz",
+			"ES_CekPintu",
+			"Menu_Labirin",
+			"Menu_Tutorial2",
+			"Menu_Tutorial3",
+			"Menu_Tutorial4",
+			"Npc12",
+			"Npc13",
+			"Npc14",
+			"Npc21",
+			"Npc22",
+			"Npc23",
+			"Npc24",
+			"Npc31",
+			"Npc32",
+			"Npc33",
+			"Npc34",
+			"Cek_Benar",
+			"Cek_Salah",
+			"Coba_Lagi"
+		],
+		"subfolders": []
+	},
+	"rootFileFolders": {
+		"script": {
+			"items": [],
+			"subfolders": []
+		},
+		"sound": {
+			"items": [],
+			"subfolders": []
+		},
+		"music": {
+			"items": [
+				{
+					"name": "Bgm_Main.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 210700698617684,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "OPENING.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 432001988679214,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Naration_Npc21.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 229184464447540,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Naration_Npc22.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 423468287255320,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Naration_Npc23.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 523578693618014,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Naration_Npc24.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 157182869447791,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Naration_Npc31.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 131066353829216,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Naration_Npc32.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 611553813332440,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Naration_Npc33.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 755528588238326,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Naration_Npc34.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 909502994730886,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Naration_Npc13.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 972459015070654,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Naration_Npc14.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 723881122656972,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Naration_Npc11.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 720634829547622,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Naration_Npc12.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 837277270212216,
+					"file-info": {
+						"purpose": "none"
+					}
+				}
+			],
+			"subfolders": []
+		},
+		"video": {
+			"items": [],
+			"subfolders": []
+		},
+		"font": {
+			"items": [],
+			"subfolders": []
+		},
+		"icon": {
+			"items": [
+				{
+					"name": "icon-16.png",
+					"type": "image/png",
+					"sid": 349096248650112,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-32.png",
+					"type": "image/png",
+					"sid": 547277412203418,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-64.png",
+					"type": "image/png",
+					"sid": 546270387116169,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-128.png",
+					"type": "image/png",
+					"sid": 457019130094693,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-256.png",
+					"type": "image/png",
+					"sid": 437668637055510,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-512.png",
+					"type": "image/png",
+					"sid": 563311533131697,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "loading-logo.png",
+					"type": "image/png",
+					"sid": 692540549406014,
+					"icon-info": {
+						"purpose": "loading-logo"
+					}
+				}
+			],
+			"subfolders": []
+		},
+		"general": {
+			"items": [],
+			"subfolders": []
+		}
+	},
+	"timelines": {
+		"items": [
+			"Timeline 1"
+		],
+		"subfolders": [
+			{
+				"items": [],
+				"subfolders": []
+			}
+		]
+	},
+	"flowcharts": {
+		"items": [
+			"Flowchart 1"
+		],
+		"subfolders": []
+	},
+	"models3d": {
+		"items": [],
+		"subfolders": []
+	},
+	"properties": {
+		"description": "Peta Gandrung",
+		"version": "1.0.0.0",
+		"autoIncrementVersion": false,
+		"author": "devi",
+		"authorEmail": "devi.anggraini@stiki.ac.id",
+		"authorWebsite": "",
+		"appId": "com.dev",
+		"pixelRounding": false,
+		"zAxisScale": "regular",
+		"fov": 0.7853981633974483,
+		"useLoaderLayout": false,
+		"fullscreenMode": "scale-outer",
+		"fullscreenQuality": "high",
+		"viewportFit": "auto",
+		"backgroundColor": [
+			0,
+			0,
+			0,
+			0
+		],
+		"splashColor": [
+			1,
+			1,
+			1,
+			0
+		],
+		"useThemeColor": false,
+		"themeColor": [
+			1,
+			1,
+			1,
+			0
+		],
+		"orientations": "landscape",
+		"webgpu": "auto",
+		"multitexturing": "auto",
+		"gpuPreference": "high-performance",
+		"framerateMode": "vsync",
+		"fixedFramerate": 30,
+		"sampling": "trilinear",
+		"downscaling": "medium",
+		"renderingMode": "auto",
+		"anisotropicFiltering": "auto",
+		"zNear": 1,
+		"zFar": 10000,
+		"maxSpriteSheetSize": 2048,
+		"loaderStyle": "splash",
+		"preloadSounds": true,
+		"uidAllocationMode": "increment",
+		"cordovaiOSScheme": "app",
+		"cordovaAndroidScheme": "https",
+		"exportFileStructure": "folders",
+		"scriptsType": "module"
+	},
+	"viewportWidth": 1834,
+	"viewportHeight": 824,
+	"firstLayout": null
+}

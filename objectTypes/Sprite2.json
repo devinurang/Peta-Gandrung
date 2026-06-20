@@ -1,0 +1,60 @@
+{
+	"name": "Sprite2",
+	"plugin-id": "Sprite",
+	"sid": 453982111581069,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 703,
+						"height": 330,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 9613433,
+						"collisionPoly": {
+							"points": [
+								0.3741109530583215,
+								0,
+								0.9886201991465149,
+								0.08181818181818182,
+								0.9928876244665719,
+								0.9181818181818182,
+								0.914651493598862,
+								0.996969696969697,
+								0.24751066856330015,
+								1,
+								0.02702702702702703,
+								0.9545454545454546,
+								0.02844950213371266,
+								0.11212121212121212,
+								0.16642958748221906,
+								0.01818181818181818
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 658292256793802,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

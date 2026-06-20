@@ -1,0 +1,53 @@
+{
+	"name": "Npc11",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 846011187957415,
+					"parameters": {
+						"object": "Next",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 390555868698231,
+					"parameters": {
+						"layout": "Npc12"
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 479984735161877,
+					"parameters": {
+						"audio-file": {
+							"path": "Naration_Npc12"
+						},
+						"loop": "not-looping",
+						"volume": "55",
+						"stereo-pan": "0",
+						"tag-optional": "\"npc12\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 185324141847328,
+					"parameters": {
+						"tag": "\"npc11\""
+					}
+				}
+			],
+			"sid": 322260633256981
+		}
+	],
+	"sid": 796153608856404
+}

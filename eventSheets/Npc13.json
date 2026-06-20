@@ -1,0 +1,53 @@
+{
+	"name": "Npc13",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 561686034958978,
+					"parameters": {
+						"object": "Next",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 228440199192348,
+					"parameters": {
+						"layout": "Npc14"
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 563484872041745,
+					"parameters": {
+						"audio-file": {
+							"path": "Naration_Npc14"
+						},
+						"loop": "not-looping",
+						"volume": "55",
+						"stereo-pan": "0",
+						"tag-optional": "\"npc14\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 650541049105241,
+					"parameters": {
+						"tag": "\"npc13\""
+					}
+				}
+			],
+			"sid": 341662789978735
+		}
+	],
+	"sid": 703491666328552
+}

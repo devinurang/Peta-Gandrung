@@ -1,0 +1,1744 @@
+{
+	"name": "ES_Quiz",
+	"events": [
+		{
+			"eventType": "variable",
+			"name": "SoalIndex",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 908488852725396
+		},
+		{
+			"eventType": "variable",
+			"name": "Score",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 157131379563829
+		},
+		{
+			"eventType": "variable",
+			"name": "QuizId",
+			"type": "number",
+			"initialValue": "1",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 807836087108305
+		},
+		{
+			"eventType": "variable",
+			"name": "KeyTotal",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 250330090097389
+		},
+		{
+			"eventType": "variable",
+			"name": "Answered",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 951297500589903
+		},
+		{
+			"eventType": "variable",
+			"name": "Status",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 501344067713813
+		},
+		{
+			"eventType": "variable",
+			"name": "TotalScore",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 887747497098610
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 747933848121517
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 123362570172881,
+					"parameters": {
+						"variable": "SoalIndex",
+						"value": "(QuizID - 1) * 5"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 600471507529530,
+					"parameters": {
+						"variable": "Score",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 125250206792645,
+					"parameters": {
+						"x": "0",
+						"y": "0",
+						"value": "\"Tari Gandrung adalah tarian dari…\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 983844807894020,
+					"parameters": {
+						"x": "0",
+						"y": "1",
+						"value": "\"A. Jakarta\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 605626448888153,
+					"parameters": {
+						"x": "0",
+						"y": "2",
+						"value": "\"B. Banyuwangi\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 487757986549202,
+					"parameters": {
+						"x": "0",
+						"y": "3",
+						"value": "\"C. Bali\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 812226438874517,
+					"parameters": {
+						"x": "0",
+						"y": "4",
+						"value": "\"D. Bandung\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 611011371132648,
+					"parameters": {
+						"x": "0",
+						"y": "5",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 380357471600572,
+					"parameters": {
+						"x": "1",
+						"y": "0",
+						"value": "\"Tari Gandrung biasanya dibawakan oleh…\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 565715205082234,
+					"parameters": {
+						"x": "1",
+						"y": "1",
+						"value": "\"A. Laki-laki\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 922173274787543,
+					"parameters": {
+						"x": "1",
+						"y": "2",
+						"value": "\"B. Perempuan\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 405203304669442,
+					"parameters": {
+						"x": "1",
+						"y": "3",
+						"value": "\"C. Hewan\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 835811053688375,
+					"parameters": {
+						"x": "1",
+						"y": "4",
+						"value": "\"D. Robot\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 239233845806215,
+					"parameters": {
+						"x": "1",
+						"y": "5",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 474380293437001,
+					"parameters": {
+						"x": "2",
+						"y": "0",
+						"value": "\"Tari Gandrung diiringi oleh…\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 913981433649709,
+					"parameters": {
+						"x": "2",
+						"y": "1",
+						"value": "\"A. Musik tradisional\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 373689393561555,
+					"parameters": {
+						"x": "2",
+						"y": "2",
+						"value": "\"B. Musik DJ\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 127121918594807,
+					"parameters": {
+						"x": "2",
+						"y": "3",
+						"value": "\"C. Musik rock\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 876523071438692,
+					"parameters": {
+						"x": "2",
+						"y": "4",
+						"value": "\"D. Tidak pakai musik\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 192042710388598,
+					"parameters": {
+						"x": "2",
+						"y": "5",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 476320449004010,
+					"parameters": {
+						"x": "3",
+						"y": "0",
+						"value": "\"Gerakan Tari Gandrung itu…\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 670856134168842,
+					"parameters": {
+						"x": "3",
+						"y": "1",
+						"value": "\"A. Sedih\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 708932042032008,
+					"parameters": {
+						"x": "3",
+						"y": "2",
+						"value": "\"B. Marah\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 567347438925256,
+					"parameters": {
+						"x": "3",
+						"y": "3",
+						"value": "\"C. Lincah dan ceria\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 568474253529435,
+					"parameters": {
+						"x": "3",
+						"y": "4",
+						"value": "\"D. Diam saja\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 942916502637247,
+					"parameters": {
+						"x": "3",
+						"y": "5",
+						"value": "2"
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 983641948372352,
+					"parameters": {
+						"x": "4",
+						"y": "0",
+						"value": "\"Tari Gandrung adalah…\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 210005637410133,
+					"parameters": {
+						"x": "4",
+						"y": "1",
+						"value": "\"A. Budaya Banyuwangi\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 294469877162598,
+					"parameters": {
+						"x": "4",
+						"y": "2",
+						"value": "\"B. Permainan\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 843663459762823,
+					"parameters": {
+						"x": "4",
+						"y": "3",
+						"value": "\"C. Film\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 204307305250496,
+					"parameters": {
+						"x": "4",
+						"y": "4",
+						"value": "\"D. Lagu\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 878395260939074,
+					"parameters": {
+						"x": "4",
+						"y": "5",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 221829908326991,
+					"parameters": {
+						"x": "5",
+						"y": "0",
+						"value": "\"Desa wisata budaya di Banyuwangi adalah…\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 995837437551002,
+					"parameters": {
+						"x": "5",
+						"y": "1",
+						"value": "\"A. Desa Kemiren\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 628799723378528,
+					"parameters": {
+						"x": "5",
+						"y": "2",
+						"value": "\"B. Desa Modern\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 177278714368371,
+					"parameters": {
+						"x": "5",
+						"y": "3",
+						"value": "\"C. Desa Kota\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 324227682522503,
+					"parameters": {
+						"x": "5",
+						"y": "4",
+						"value": "\"D. Desa Baru\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 316628940365260,
+					"parameters": {
+						"x": "5",
+						"y": "5",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 290035032785924,
+					"parameters": {
+						"x": "6",
+						"y": "0",
+						"value": "\"Desa Kemiren dikenal sebagai…\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 483800282393666,
+					"parameters": {
+						"x": "6",
+						"y": "1",
+						"value": "\"A. Desa biasa\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 361836778065143,
+					"parameters": {
+						"x": "6",
+						"y": "2",
+						"value": "\"B. Desa wisata budaya\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 343256423019083,
+					"parameters": {
+						"x": "6",
+						"y": "3",
+						"value": "\"C. Desa kosong\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 280053817005861,
+					"parameters": {
+						"x": "6",
+						"y": "4",
+						"value": "\"D. Desa industri\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 241590167712183,
+					"parameters": {
+						"x": "6",
+						"y": "5",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 878929894384081,
+					"parameters": {
+						"x": "7",
+						"y": "0",
+						"value": "\"Penduduk Desa Kemiren adalah…\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 312481533064726,
+					"parameters": {
+						"x": "7",
+						"y": "1",
+						"value": "\"A. Suku Osing\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 844245634706034,
+					"parameters": {
+						"x": "7",
+						"y": "2",
+						"value": "\"B. Suku Jawa\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 360444432647681,
+					"parameters": {
+						"x": "7",
+						"y": "3",
+						"value": "\"C. Suku Bali\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 421518020456593,
+					"parameters": {
+						"x": "7",
+						"y": "4",
+						"value": "\"D. Suku Sunda\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 603025786312089,
+					"parameters": {
+						"x": "7",
+						"y": "5",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 963982297717622,
+					"parameters": {
+						"x": "8",
+						"y": "0",
+						"value": "\"Bahasa yang digunakan di Desa Kemiren adalah…\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 434487558986548,
+					"parameters": {
+						"x": "8",
+						"y": "1",
+						"value": "\"A. Bahasa Inggris\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 670713774698694,
+					"parameters": {
+						"x": "8",
+						"y": "2",
+						"value": "\"B. Bahasa Indonesia\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 976457960595899,
+					"parameters": {
+						"x": "8",
+						"y": "3",
+						"value": "\"C. Bahasa Osing\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 623811827447956,
+					"parameters": {
+						"x": "8",
+						"y": "4",
+						"value": "\"D. Bahasa Jepang\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 119253447437641,
+					"parameters": {
+						"x": "8",
+						"y": "5",
+						"value": "2"
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 190264057688135,
+					"parameters": {
+						"x": "9",
+						"y": "0",
+						"value": "\"Desa Kemiren cocok untuk…\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 554863852531971,
+					"parameters": {
+						"x": "9",
+						"y": "1",
+						"value": "\"A. Bermain game saja\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 124692738732763,
+					"parameters": {
+						"x": "9",
+						"y": "2",
+						"value": "\"B. Belajar budaya\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 158915156270447,
+					"parameters": {
+						"x": "9",
+						"y": "3",
+						"value": "\"C. Tidur\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 862220638113229,
+					"parameters": {
+						"x": "9",
+						"y": "4",
+						"value": "\"D. Belanja\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 807319309182905,
+					"parameters": {
+						"x": "9",
+						"y": "5",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 871587886956629,
+					"parameters": {
+						"x": "10",
+						"y": "0",
+						"value": "\"Kawah Ijen ada di…\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 273522197775924,
+					"parameters": {
+						"x": "10",
+						"y": "1",
+						"value": "\"A. Banyuwangi\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 702659689604606,
+					"parameters": {
+						"x": "10",
+						"y": "2",
+						"value": "\"B. Jakarta\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 408424768965291,
+					"parameters": {
+						"x": "10",
+						"y": "3",
+						"value": "\"C. Bandung\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 984517461016648,
+					"parameters": {
+						"x": "10",
+						"y": "4",
+						"value": "\"D. Surabaya\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 759427657182862,
+					"parameters": {
+						"x": "10",
+						"y": "5",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 241695692090830,
+					"parameters": {
+						"x": "11",
+						"y": "0",
+						"value": "\"Kawah Ijen terkenal dengan…\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 324196047554338,
+					"parameters": {
+						"x": "11",
+						"y": "1",
+						"value": "\"A. Api biru\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 518784210721358,
+					"parameters": {
+						"x": "11",
+						"y": "2",
+						"value": "\"B. Air merah\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 537214704376379,
+					"parameters": {
+						"x": "11",
+						"y": "3",
+						"value": "\"C. Salju\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 272972137710287,
+					"parameters": {
+						"x": "11",
+						"y": "4",
+						"value": "\"D. Angin\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 627803237052340,
+					"parameters": {
+						"x": "11",
+						"y": "5",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 189620163696703,
+					"parameters": {
+						"x": "12",
+						"y": "0",
+						"value": "\"Api biru di Kawah Ijen termasuk…\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 854618925582123,
+					"parameters": {
+						"x": "12",
+						"y": "1",
+						"value": "\"A. Biasa saja\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 924517962520095,
+					"parameters": {
+						"x": "12",
+						"y": "2",
+						"value": "\"B. Langka\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 245699192745284,
+					"parameters": {
+						"x": "12",
+						"y": "3",
+						"value": "\"C. Tidak ada\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 496256679179320,
+					"parameters": {
+						"x": "12",
+						"y": "4",
+						"value": "\"D. Banyak di semua tempat\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 299685324911893,
+					"parameters": {
+						"x": "12",
+						"y": "5",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 654178390500708,
+					"parameters": {
+						"x": "13",
+						"y": "0",
+						"value": "\"Salah satu pantai di Banyuwangi adalah…\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 967544135657739,
+					"parameters": {
+						"x": "13",
+						"y": "1",
+						"value": "\"A. Pulau Merah\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 771294620694211,
+					"parameters": {
+						"x": "13",
+						"y": "2",
+						"value": "\"B. Monas\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 530849426333124,
+					"parameters": {
+						"x": "13",
+						"y": "3",
+						"value": "\"C. Malioboro\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 911642916191616,
+					"parameters": {
+						"x": "13",
+						"y": "4",
+						"value": "\"D. Tugu\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 182512566353425,
+					"parameters": {
+						"x": "13",
+						"y": "5",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 659350536268434,
+					"parameters": {
+						"x": "14",
+						"y": "0",
+						"value": "\"Banyuwangi terkenal karena…\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 265620177171308,
+					"parameters": {
+						"x": "14",
+						"y": "1",
+						"value": "\"A. Wisata alamnya\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 713128146456289,
+					"parameters": {
+						"x": "14",
+						"y": "2",
+						"value": "\"B. Gedung tinggi\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 542972739240426,
+					"parameters": {
+						"x": "14",
+						"y": "3",
+						"value": "\"C. Jalan tol\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 455499969404648,
+					"parameters": {
+						"x": "14",
+						"y": "4",
+						"value": "\"D. Mall\""
+					}
+				},
+				{
+					"id": "set-at-xy",
+					"objectClass": "QuizData",
+					"sid": 393123315873749,
+					"parameters": {
+						"x": "14",
+						"y": "5",
+						"value": "0"
+					}
+				}
+			],
+			"sid": 558809372857520
+		},
+		{
+			"eventType": "variable",
+			"name": "Quiz1_Done",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 423831360431925
+		},
+		{
+			"eventType": "variable",
+			"name": "Quiz2_Done",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 774240310880761
+		},
+		{
+			"eventType": "variable",
+			"name": "Quiz3_Done",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 163371407942680
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 415590178425648
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 101517650860360,
+					"parameters": {
+						"variable": "SoalIndex",
+						"comparison": 2,
+						"value": "(QuizID * 5)"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-text",
+					"objectClass": "Text_Soal",
+					"sid": 632959323144113,
+					"parameters": {
+						"text": "QuizData.At(SoalIndex,0)"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "Text_A",
+					"sid": 531370003529096,
+					"parameters": {
+						"text": "QuizData.At(SoalIndex, 1)"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "Text_B",
+					"sid": 639149188974108,
+					"parameters": {
+						"text": "QuizData.At(SoalIndex,2)"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "Text_C",
+					"sid": 862445202755579,
+					"parameters": {
+						"text": "QuizData.At(SoalIndex,3)"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "Text_D",
+					"sid": 753699065833445,
+					"parameters": {
+						"text": "QuizData.At(SoalIndex,4)"
+					}
+				}
+			],
+			"sid": 398464020024665
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 678294746532061,
+					"parameters": {
+						"object": "Btn_A",
+						"type": "start"
+					}
+				},
+				{
+					"id": "compare-two-values",
+					"objectClass": "System",
+					"sid": 576503637130617,
+					"parameters": {
+						"first-value": "QuizData.At(SoalIndex,5)",
+						"comparison": 0,
+						"second-value": "0"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 842920818172240,
+					"parameters": {
+						"variable": "SoalIndex",
+						"comparison": 2,
+						"value": "(QuizID * 5)"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 975225310296215,
+					"parameters": {
+						"variable": "Score",
+						"value": "1"
+					}
+				},
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 908618000119086,
+					"parameters": {
+						"variable": "TotalScore",
+						"value": "1"
+					}
+				}
+			],
+			"sid": 740988634173756
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 715055512998127,
+					"parameters": {
+						"object": "Btn_A",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 952073285620184,
+					"parameters": {
+						"variable": "SoalIndex",
+						"value": "1"
+					}
+				}
+			],
+			"sid": 122098530092046
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 373937450780736,
+					"parameters": {
+						"object": "Btn_B",
+						"type": "start"
+					}
+				},
+				{
+					"id": "compare-two-values",
+					"objectClass": "System",
+					"sid": 128145196569725,
+					"parameters": {
+						"first-value": "QuizData.At(SoalIndex,5)",
+						"comparison": 0,
+						"second-value": "1"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 553864668436693,
+					"parameters": {
+						"variable": "SoalIndex",
+						"comparison": 2,
+						"value": "(QuizID * 5)"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 604457400063159,
+					"parameters": {
+						"variable": "Score",
+						"value": "1"
+					}
+				},
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 863977953921902,
+					"parameters": {
+						"variable": "TotalScore",
+						"value": "1"
+					}
+				}
+			],
+			"sid": 698939387032639
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 213410463759728,
+					"parameters": {
+						"object": "Btn_B",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 492088935265301,
+					"parameters": {
+						"variable": "SoalIndex",
+						"value": "1"
+					}
+				}
+			],
+			"sid": 997926765695541
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 379192949287671,
+					"parameters": {
+						"object": "Btn_C",
+						"type": "start"
+					}
+				},
+				{
+					"id": "compare-two-values",
+					"objectClass": "System",
+					"sid": 321962633244535,
+					"parameters": {
+						"first-value": "QuizData.At(SoalIndex,5)",
+						"comparison": 0,
+						"second-value": "2"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 873288363973923,
+					"parameters": {
+						"variable": "SoalIndex",
+						"comparison": 0,
+						"value": "(QuizID * 5)"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 719761057047313,
+					"parameters": {
+						"variable": "Score",
+						"value": "1"
+					}
+				},
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 407580247224962,
+					"parameters": {
+						"variable": "TotalScore",
+						"value": "1"
+					}
+				}
+			],
+			"sid": 439730271566391
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 374774582954134,
+					"parameters": {
+						"object": "Btn_C",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 873605503215530,
+					"parameters": {
+						"variable": "SoalIndex",
+						"value": "1"
+					}
+				}
+			],
+			"sid": 689109385861550
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 642949153216308,
+					"parameters": {
+						"object": "Btn_D",
+						"type": "start"
+					}
+				},
+				{
+					"id": "compare-two-values",
+					"objectClass": "System",
+					"sid": 665627193565187,
+					"parameters": {
+						"first-value": "QuizData.At(SoalIndex,5)",
+						"comparison": 0,
+						"second-value": "3"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 806602209021790,
+					"parameters": {
+						"variable": "SoalIndex",
+						"comparison": 0,
+						"value": "(QuizID * 5)"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 919283159801558,
+					"parameters": {
+						"variable": "Score",
+						"value": "1"
+					}
+				},
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 247892655930182,
+					"parameters": {
+						"variable": "TotalScore",
+						"value": "1"
+					}
+				}
+			],
+			"sid": 165302172236632
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 295483783224444,
+					"parameters": {
+						"object": "Btn_D",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 195674862729830,
+					"parameters": {
+						"variable": "SoalIndex",
+						"value": "1"
+					}
+				}
+			],
+			"sid": 532230209112215
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 971929476448289,
+					"parameters": {
+						"variable": "SoalIndex",
+						"comparison": 5,
+						"value": "(QuizID * 5)"
+					}
+				},
+				{
+					"id": "trigger-once-while-true",
+					"objectClass": "System",
+					"sid": 143018897630901
+				}
+			],
+			"actions": [
+				{
+					"id": "set-visible",
+					"objectClass": "Text_Soal",
+					"sid": 146124770049539,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "Text_Hasil",
+					"sid": 415580641268620,
+					"parameters": {
+						"visibility": "visible"
+					}
+				}
+			],
+			"sid": 864318323372814,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 951828824955010,
+							"parameters": {
+								"variable": "Score",
+								"comparison": 5,
+								"value": "3"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-text",
+							"objectClass": "Text_Hasil",
+							"sid": 798684683440094,
+							"parameters": {
+								"text": "\"Berhasil Mendapatkan Kunci\""
+							}
+						},
+						{
+							"id": "add-to-eventvar",
+							"objectClass": "System",
+							"sid": 222402051483878,
+							"parameters": {
+								"variable": "KeyTotal",
+								"value": "1"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Text_A",
+							"sid": 464326140663895,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Text_B",
+							"sid": 718505297143962,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Text_C",
+							"sid": 386675619419842,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Text_D",
+							"sid": 150680613026532,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Btn_A",
+							"sid": 834314252713714,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Btn_B",
+							"sid": 306528222934479,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Btn_C",
+							"sid": 637715852119949,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Btn_D",
+							"sid": 972321556444630,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Text_Hasil",
+							"sid": 420791750128418,
+							"parameters": {
+								"visibility": "visible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Key",
+							"sid": 858967134580658,
+							"parameters": {
+								"visibility": "visible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Next",
+							"sid": 340851671555659,
+							"parameters": {
+								"visibility": "visible"
+							}
+						}
+					],
+					"sid": 512018226083925
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "else",
+							"objectClass": "System",
+							"sid": 724708421691452
+						}
+					],
+					"actions": [
+						{
+							"id": "set-text",
+							"objectClass": "Text_Hasil",
+							"sid": 784677111574467,
+							"parameters": {
+								"text": "\"Gagal Mendapatkan Kunci, Jawab Pertanyaan Lagi Yaaa\""
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Text_A",
+							"sid": 570965419385771,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Text_B",
+							"sid": 652678749535589,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Text_C",
+							"sid": 758825954797847,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Text_D",
+							"sid": 589738724601728,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Btn_A",
+							"sid": 393520825582146,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Btn_B",
+							"sid": 933392668164405,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Btn_C",
+							"sid": 424215673496555,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Btn_D",
+							"sid": 135931417618525,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Text_Hasil",
+							"sid": 850274798332617,
+							"parameters": {
+								"visibility": "visible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Key",
+							"sid": 821306799407720,
+							"parameters": {
+								"visibility": "visible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "Next",
+							"sid": 386243473712962,
+							"parameters": {
+								"visibility": "visible"
+							}
+						}
+					],
+					"sid": 191730147808342
+				}
+			]
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 787838884029068,
+					"parameters": {
+						"object": "Next",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 263512842031907,
+					"parameters": {
+						"layout": "Labirin"
+					}
+				}
+			],
+			"sid": 320418244284408
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 501128018655513,
+					"parameters": {
+						"variable": "SoalIndex",
+						"comparison": 5,
+						"value": "(QuizID * 5)"
+					}
+				},
+				{
+					"id": "trigger-once-while-true",
+					"objectClass": "System",
+					"sid": 577156940528371
+				}
+			],
+			"actions": [],
+			"sid": 189459086657923
+		}
+	],
+	"sid": 859426155871790
+}

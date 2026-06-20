@@ -1,0 +1,789 @@
+{
+	"name": "Menu_Labirin",
+	"events": [
+		{
+			"eventType": "variable",
+			"name": "PlayerX",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 428899310410708
+		},
+		{
+			"eventType": "variable",
+			"name": "PlayerY",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 184774972768817
+		},
+		{
+			"eventType": "variable",
+			"name": "isAtDoor",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 716612312109788
+		},
+		{
+			"eventType": "variable",
+			"name": "TargetX",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 151332787188507
+		},
+		{
+			"eventType": "variable",
+			"name": "TargetY",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 187209595266937
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 408774156726562
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 783589095069500,
+					"parameters": {
+						"variable": "PlayerX",
+						"comparison": 1,
+						"value": "0"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-position",
+					"objectClass": "Player",
+					"sid": 683506401708152,
+					"parameters": {
+						"x": "PlayerX",
+						"y": "PlayerY"
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 355452578688969,
+					"parameters": {
+						"tag": "\"opening\""
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 930861152317092,
+					"parameters": {
+						"audio-file": {
+							"path": "Bgm_Main"
+						},
+						"loop": "looping",
+						"volume": "25",
+						"stereo-pan": "0",
+						"tag-optional": "\"BGM\""
+					}
+				}
+			],
+			"sid": 715904491859255
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "Player",
+					"sid": 173239183074486,
+					"parameters": {
+						"object": "Ikon_Quiz1"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 899314035356238,
+					"parameters": {
+						"variable": "KeyTotal",
+						"comparison": 2,
+						"value": "1"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 772427851303807,
+					"parameters": {
+						"variable": "PlayerX",
+						"value": "Player.X"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 779640540312247,
+					"parameters": {
+						"variable": "PlayerY",
+						"value": "Player.Y"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 215022706998482,
+					"parameters": {
+						"variable": "QuizId",
+						"value": "1"
+					}
+				},
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 534535908251764,
+					"parameters": {
+						"layout": "Layout_Quiz"
+					}
+				}
+			],
+			"sid": 865849481301224
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "Player",
+					"sid": 844665542798081,
+					"parameters": {
+						"object": "Ikon_Quiz2"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 524745819856918,
+					"parameters": {
+						"variable": "KeyTotal",
+						"comparison": 2,
+						"value": "2"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 982268884365873,
+					"parameters": {
+						"variable": "PlayerX",
+						"value": "Player.X"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 742357862067254,
+					"parameters": {
+						"variable": "PlayerY",
+						"value": "Player.Y"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 707298914913266,
+					"parameters": {
+						"variable": "QuizId",
+						"value": "2"
+					}
+				},
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 422862109360069,
+					"parameters": {
+						"layout": "Layout_Quiz"
+					}
+				}
+			],
+			"sid": 676335010296910
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "Player",
+					"sid": 446681450085667,
+					"parameters": {
+						"object": "Ikon_Quiz3"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 485668347887042,
+					"parameters": {
+						"variable": "KeyTotal",
+						"comparison": 2,
+						"value": "3"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 942563069445479,
+					"parameters": {
+						"variable": "PlayerX",
+						"value": "Player.X"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 248618227277480,
+					"parameters": {
+						"variable": "PlayerY",
+						"value": "Player.Y"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 833725452667996,
+					"parameters": {
+						"variable": "QuizId",
+						"value": "3"
+					}
+				},
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 605001942911880,
+					"parameters": {
+						"layout": "Layout_Quiz"
+					}
+				}
+			],
+			"sid": 500921154269250
+		},
+		{
+			"eventType": "variable",
+			"name": "Quiz2_Used",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 494835885904039
+		},
+		{
+			"eventType": "variable",
+			"name": "Quiz3_Used",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 102839176312926
+		},
+		{
+			"eventType": "variable",
+			"name": "Quiz1_Used",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 421839452083668
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "Player",
+					"sid": 684344189677780,
+					"parameters": {
+						"object": "Ikon_Npc1"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 663130303064026,
+					"parameters": {
+						"variable": "Quiz1_Used",
+						"comparison": 0,
+						"value": "0"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 595381777405790,
+					"parameters": {
+						"variable": "PlayerX",
+						"value": "Player.X"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 438146867008848,
+					"parameters": {
+						"variable": "PlayerY",
+						"value": "Player.Y"
+					}
+				},
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 303237902348833,
+					"parameters": {
+						"layout": "Npc11"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 576947017198515,
+					"parameters": {
+						"variable": "Quiz1_Used",
+						"value": "1"
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 812409287626774,
+					"parameters": {
+						"audio-file": {
+							"path": "Naration_Npc11"
+						},
+						"loop": "not-looping",
+						"volume": "55",
+						"stereo-pan": "0",
+						"tag-optional": "\"npc11\""
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "Ikon_Npc1",
+					"sid": 761173335255842,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				}
+			],
+			"sid": 928958103774091
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "Player",
+					"sid": 297317837795170,
+					"parameters": {
+						"object": "Ikon_Npc2"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 951599737685226,
+					"parameters": {
+						"variable": "Quiz2_Used",
+						"comparison": 0,
+						"value": "0"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 971301867076926,
+					"parameters": {
+						"variable": "PlayerX",
+						"value": "Player.X"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 663490135110500,
+					"parameters": {
+						"variable": "PlayerY",
+						"value": "Player.Y"
+					}
+				},
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 282141979463115,
+					"parameters": {
+						"layout": "Npc21"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 894181328832277,
+					"parameters": {
+						"variable": "Quiz2_Used",
+						"value": "1"
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 541369247651399,
+					"parameters": {
+						"audio-file": {
+							"path": "Naration_Npc21"
+						},
+						"loop": "not-looping",
+						"volume": "55",
+						"stereo-pan": "0",
+						"tag-optional": "\"npc21\""
+					}
+				}
+			],
+			"sid": 255006524761188
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "Player",
+					"sid": 417832480575768,
+					"parameters": {
+						"object": "Ikon_Npc3"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 121031883650010,
+					"parameters": {
+						"variable": "Quiz3_Used",
+						"comparison": 0,
+						"value": "0"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 131616072817536,
+					"parameters": {
+						"variable": "PlayerX",
+						"value": "Player.X"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 633429998054626,
+					"parameters": {
+						"variable": "PlayerY",
+						"value": "Player.Y"
+					}
+				},
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 382678106740267,
+					"parameters": {
+						"layout": "Npc31"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 414621884744634,
+					"parameters": {
+						"variable": "Quiz3_Used",
+						"value": "1"
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 669910094441274,
+					"parameters": {
+						"audio-file": {
+							"path": "Naration_Npc31"
+						},
+						"loop": "not-looping",
+						"volume": "55",
+						"stereo-pan": "0",
+						"tag-optional": "\"npc31\""
+					}
+				}
+			],
+			"sid": 307823657294668
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "Player",
+					"sid": 516704128231891,
+					"parameters": {
+						"object": "pintu"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 948521668892610,
+					"parameters": {
+						"variable": "isAtDoor",
+						"comparison": 0,
+						"value": "0"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 312985582794195,
+					"parameters": {
+						"layout": "Cek_Pintu"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 880862043660315,
+					"parameters": {
+						"variable": "PlayerX",
+						"value": "Player.X"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 247241542455111,
+					"parameters": {
+						"variable": "PlayerY",
+						"value": "Player.Y"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 760917047184563,
+					"parameters": {
+						"variable": "isAtDoor",
+						"value": "1"
+					}
+				}
+			],
+			"sid": 622597951512486
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-in-touch",
+					"objectClass": "Touch",
+					"sid": 353730640596345
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 629809284871838,
+					"parameters": {
+						"variable": "TargetX",
+						"value": "Touch.X\n"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 822596608508891,
+					"parameters": {
+						"variable": "TargetY",
+						"value": "Touch.Y\n"
+					}
+				}
+			],
+			"sid": 894854341675217,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 547300900437321,
+							"parameters": {
+								"first-value": "Touch.X",
+								"comparison": 4,
+								"second-value": "Player.X + 10"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "simulate-control",
+							"objectClass": "Player",
+							"sid": 440121484569381,
+							"behaviorType": "8Direction",
+							"parameters": {
+								"control": "right"
+							}
+						}
+					],
+					"sid": 261421160543309
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 363874922111987,
+							"parameters": {
+								"first-value": "Touch.X",
+								"comparison": 2,
+								"second-value": "Player.X + 10"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "simulate-control",
+							"objectClass": "Player",
+							"sid": 399260198894633,
+							"behaviorType": "8Direction",
+							"parameters": {
+								"control": "left"
+							}
+						}
+					],
+					"sid": 885167384439186
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 497983918524834,
+							"parameters": {
+								"first-value": "Touch.Y",
+								"comparison": 4,
+								"second-value": "Player.Y + 10"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "simulate-control",
+							"objectClass": "Player",
+							"sid": 140714589311820,
+							"behaviorType": "8Direction",
+							"parameters": {
+								"control": "down"
+							}
+						}
+					],
+					"sid": 278668474062337
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-two-values",
+							"objectClass": "System",
+							"sid": 856881393923076,
+							"parameters": {
+								"first-value": "Touch.Y",
+								"comparison": 2,
+								"second-value": "Player.Y - 10"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "simulate-control",
+							"objectClass": "Player",
+							"sid": 512686725372570,
+							"behaviorType": "8Direction",
+							"parameters": {
+								"control": "up"
+							}
+						}
+					],
+					"sid": 615317028385607
+				}
+			]
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 121778103130875
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 244682055565246,
+					"parameters": {
+						"variable": "PlayerX",
+						"value": "lerp(Player.X, TargetX, 0.2)"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 191055496600204,
+					"parameters": {
+						"variable": "PlayerY",
+						"value": "lerp(Player.Y, TargetY, 0.2)"
+					}
+				}
+			],
+			"sid": 685236355116667
+		}
+	],
+	"sid": 765443683495510
+}

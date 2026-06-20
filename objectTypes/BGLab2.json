@@ -1,0 +1,29 @@
+{
+	"name": "BGLab2",
+	"plugin-id": "TiledBg",
+	"sid": 533426517948355,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "solid",
+			"name": "Solid",
+			"sid": 875878695231467
+		}
+	],
+	"effectTypes": [],
+	"image": {
+		"width": 250,
+		"height": 250,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"fileType": "image/png",
+		"imageSpriteId": 6959396,
+		"useCollisionPoly": true,
+		"tag": ""
+	}
+}

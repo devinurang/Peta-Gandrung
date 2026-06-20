@@ -1,0 +1,98 @@
+{
+	"name": "ainidiam",
+	"plugin-id": "Sprite",
+	"sid": 658700887900432,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 408,
+						"height": 611,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 8474124,
+						"collisionPoly": {
+							"points": [
+								0.5367647058823529,
+								0.10147299509001637,
+								0.5808823529411765,
+								0.1276595744680851,
+								0.7916666666666666,
+								0.5859247135842881,
+								0.678921568627451,
+								0.779050736497545,
+								0.5490196078431373,
+								0.9132569558101473,
+								0.4019607843137255,
+								0.9050736497545008,
+								0.30637254901960786,
+								0.8003273322422259,
+								0.19117647058823528,
+								0.5891980360065466,
+								0.4264705882352941,
+								0.09983633387888707
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 408,
+						"height": 612,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 4564885,
+						"collisionPoly": {
+							"points": [
+								0.5367647058823529,
+								0.10130718954248366,
+								0.5808823529411765,
+								0.12745098039215685,
+								0.7965686274509803,
+								0.5882352941176471,
+								0.678921568627451,
+								0.7859477124183006,
+								0.5514705882352942,
+								0.9183006535947712,
+								0.40441176470588236,
+								0.9150326797385621,
+								0.3014705882352941,
+								0.8022875816993464,
+								0.18872549019607843,
+								0.5915032679738562,
+								0.42401960784313725,
+								0.10130718954248366
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 682361133613691,
+				"name": "Animation 1",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 1
+			}
+		],
+		"subfolders": []
+	}
+}

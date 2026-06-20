@@ -1,0 +1,84 @@
+{
+	"name": "sangokdiam",
+	"plugin-id": "Sprite",
+	"sid": 301140551993774,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 500,
+						"height": 500,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 376864,
+						"collisionPoly": {
+							"points": [
+								0.58,
+								0.156,
+								0.684,
+								0.59,
+								0.58,
+								0.89,
+								0.44,
+								0.878,
+								0.342,
+								0.594,
+								0.342,
+								0.552
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 500,
+						"height": 500,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 2059237,
+						"collisionPoly": {
+							"points": [
+								0.58,
+								0.156,
+								0.684,
+								0.59,
+								0.58,
+								0.89,
+								0.44,
+								0.878,
+								0.342,
+								0.552
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 948860738186233,
+				"name": "Animation 1",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 2
+			}
+		],
+		"subfolders": []
+	}
+}

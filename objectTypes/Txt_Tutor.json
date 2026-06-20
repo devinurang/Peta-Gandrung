@@ -1,0 +1,70 @@
+{
+	"name": "Txt_Tutor",
+	"plugin-id": "Sprite",
+	"sid": 345594813555624,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 267,
+						"height": 69,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 1816246,
+						"collisionPoly": {
+							"points": [
+								0.41947565543071164,
+								0,
+								0.5056179775280899,
+								0,
+								0.6441947565543071,
+								0.014492753623188406,
+								0.7303370786516854,
+								0.043478260869565216,
+								0.9400749063670412,
+								0.17391304347826086,
+								0.9550561797752809,
+								0.2318840579710145,
+								0.9962546816479401,
+								0.8695652173913043,
+								0.9325842696629213,
+								0.9855072463768116,
+								0.0749063670411985,
+								0.8985507246376812,
+								0.06367041198501873,
+								0.855072463768116,
+								0.003745318352059925,
+								0.2318840579710145,
+								0.03745318352059925,
+								0.14492753623188406,
+								0.16104868913857678,
+								0.07246376811594203
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 570244919143701,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -1,0 +1,48 @@
+{
+	"instanceFolderJson": {
+		"items": [],
+		"subfolders": []
+	},
+	"instanceFolderUIStateJson": {
+		"expanded": true,
+		"subfolders": [],
+		"misc": {
+			"global": true,
+			"layout": []
+		}
+	},
+	"instanceFolderItemsJson": [
+		{
+			"sid": 752025254929061,
+			"expanded": true
+		},
+		{
+			"sid": 305208846199534,
+			"expanded": true
+		},
+		{
+			"sid": 309188979689551,
+			"expanded": true
+		},
+		{
+			"sid": 183797683250584,
+			"expanded": true
+		},
+		{
+			"sid": 292833511569334,
+			"expanded": true
+		},
+		{
+			"sid": 242444188973777,
+			"expanded": true
+		},
+		{
+			"sid": 822529877474916,
+			"expanded": true
+		},
+		{
+			"sid": 960210114521307,
+			"expanded": true
+		}
+	]
+}

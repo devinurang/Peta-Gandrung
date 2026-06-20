@@ -1,0 +1,53 @@
+{
+	"name": "Npc23",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 741190208577859,
+					"parameters": {
+						"object": "Next",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 408213879773996,
+					"parameters": {
+						"layout": "Npc24"
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 388475632619886,
+					"parameters": {
+						"audio-file": {
+							"path": "Naration_Npc24"
+						},
+						"loop": "not-looping",
+						"volume": "55",
+						"stereo-pan": "0",
+						"tag-optional": "\"npc24\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 714367611587864,
+					"parameters": {
+						"tag": "\"npc23\""
+					}
+				}
+			],
+			"sid": 920720067302941
+		}
+	],
+	"sid": 559073634750152
+}

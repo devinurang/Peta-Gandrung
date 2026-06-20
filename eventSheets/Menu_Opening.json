@@ -1,0 +1,144 @@
+{
+	"name": "Menu_Opening",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 756466106569872,
+					"parameters": {
+						"object": "Btn_Mulai",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 282956070671131,
+					"parameters": {
+						"tag": "\"opening\""
+					}
+				},
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 238675054319357,
+					"parameters": {
+						"layout": "Labirin"
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 116557351069918,
+					"parameters": {
+						"audio-file": {
+							"path": "Bgm_Main"
+						},
+						"loop": "looping",
+						"volume": "25",
+						"stereo-pan": "0",
+						"tag-optional": "\"BGM\""
+					}
+				}
+			],
+			"sid": 918726298884759
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 434615427178585,
+					"parameters": {
+						"object": "Sprite19",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 335741090054446,
+					"parameters": {
+						"layout": "Tutorial"
+					}
+				}
+			],
+			"sid": 901106336215239
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 756607023198842
+				}
+			],
+			"actions": [
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 997425540147986,
+					"parameters": {
+						"audio-file": {
+							"path": "OPENING"
+						},
+						"loop": "looping",
+						"volume": "40",
+						"stereo-pan": "0",
+						"tag-optional": "\"opening\""
+					}
+				},
+				{
+					"id": "request-fullscreen",
+					"objectClass": "Browser",
+					"sid": 148135796793394,
+					"parameters": {
+						"mode": "stretch-scale-outer",
+						"navigation-ui": "auto"
+					}
+				},
+				{
+					"id": "lock-orientation",
+					"objectClass": "Browser",
+					"sid": 129298351988335,
+					"parameters": {
+						"orientation": "landscape"
+					}
+				}
+			],
+			"sid": 608688105421353
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 736262326764327
+				}
+			],
+			"actions": [
+				{
+					"id": "scroll-to-position",
+					"objectClass": "System",
+					"sid": 711566974610743,
+					"parameters": {
+						"x": "ViewportWidth(0) / 2",
+						"y": "ViewportHeight(0) / 2"
+					}
+				}
+			],
+			"sid": 673760351312989
+		}
+	],
+	"sid": 598272679393903
+}

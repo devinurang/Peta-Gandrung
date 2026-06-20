@@ -1,0 +1,80 @@
+{
+	"name": "Ikon_Npc1",
+	"plugin-id": "Sprite",
+	"sid": 187427501414871,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 27,
+						"height": 28,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 2530311,
+						"collisionPoly": {
+							"points": [
+								0.2962962962962963,
+								0,
+								0.7037037037037037,
+								0,
+								0.8518518518518519,
+								0.07142857142857142,
+								0.8888888888888888,
+								0.10714285714285714,
+								1,
+								0.2857142857142857,
+								1,
+								0.5,
+								0.9629629629629629,
+								0.6071428571428571,
+								0.8888888888888888,
+								0.75,
+								0.7037037037037037,
+								0.9285714285714286,
+								0.5555555555555556,
+								1,
+								0.4444444444444444,
+								1,
+								0.2962962962962963,
+								0.9285714285714286,
+								0.1111111111111111,
+								0.75,
+								0.037037037037037035,
+								0.6071428571428571,
+								0,
+								0.5,
+								0,
+								0.2857142857142857,
+								0.1111111111111111,
+								0.10714285714285714,
+								0.14814814814814814,
+								0.07142857142857142
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 537830407672556,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

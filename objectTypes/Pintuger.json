@@ -1,0 +1,56 @@
+{
+	"name": "Pintuger",
+	"plugin-id": "Sprite",
+	"sid": 845517012064391,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 92,
+						"height": 63,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 5017962,
+						"collisionPoly": {
+							"points": [
+								0.4782608695652174,
+								0.2857142857142857,
+								0.6739130434782609,
+								0.30158730158730157,
+								1,
+								0.9047619047619048,
+								1,
+								0.9682539682539683,
+								0.09782608695652174,
+								0.9682539682539683,
+								0.09782608695652174,
+								0.9206349206349206
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 122529716530541,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -1,0 +1,31 @@
+{
+	"name": "Menu_Tutorial3",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 831226898762903,
+					"parameters": {
+						"object": "Next",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 139041694786226,
+					"parameters": {
+						"layout": "Tutorial4"
+					}
+				}
+			],
+			"sid": 278580919803419
+		}
+	],
+	"sid": 106022019821785
+}

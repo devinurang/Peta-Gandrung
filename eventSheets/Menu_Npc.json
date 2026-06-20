@@ -1,0 +1,134 @@
+{
+	"name": "Menu_Npc",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 442734678053120,
+					"parameters": {
+						"object": "Next",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout-by-name",
+					"objectClass": "System",
+					"sid": 474700657532868,
+					"parameters": {
+						"layout": "left(layoutname,4) & (int(right(layoutname,1)) + 1)"
+					}
+				},
+				{
+					"id": "go-to-layout-by-name",
+					"objectClass": "System",
+					"sid": 155075102744744,
+					"parameters": {
+						"layout": "left(layoutname,4) & (int(right(layoutname,1)) + 1)"
+					}
+				},
+				{
+					"id": "go-to-layout-by-name",
+					"objectClass": "System",
+					"sid": 235672097816201,
+					"parameters": {
+						"layout": "left(layoutname,4) & (int(right(layoutname,1)) + 1)"
+					}
+				},
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 723654326656114,
+					"parameters": {
+						"layout": "Labirin"
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 589660889548663,
+					"parameters": {
+						"tag": "\"Naration\""
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 487672358725672,
+					"parameters": {
+						"audio-file": {
+							"path": "Naration_Npc11"
+						},
+						"loop": "not-looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"\""
+					}
+				}
+			],
+			"sid": 312073788835766
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 557832610814062
+				}
+			],
+			"actions": [
+				{
+					"id": "play-by-name",
+					"objectClass": "Audio",
+					"sid": 806727106376488,
+					"parameters": {
+						"folder": "music",
+						"audio-file-name": "\"Naration_\" & LayoutName",
+						"loop": "not-looping",
+						"volume": "55",
+						"stereo-pan": "0",
+						"tag-optional": "\"Naration\""
+					}
+				}
+			],
+			"sid": 105213209069293
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 980825270677858,
+					"parameters": {
+						"object": "Next",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 713390835041088,
+					"parameters": {
+						"audio-file": {
+							"path": "Naration_Npc11"
+						},
+						"loop": "not-looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"\""
+					}
+				}
+			],
+			"sid": 600208603114701
+		}
+	],
+	"sid": 387260817312908
+}

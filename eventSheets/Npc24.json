@@ -1,0 +1,39 @@
+{
+	"name": "Npc24",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 459894263114328,
+					"parameters": {
+						"object": "Next",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 779785572188921,
+					"parameters": {
+						"layout": "Labirin"
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 915809285569174,
+					"parameters": {
+						"tag": "\"npc24\""
+					}
+				}
+			],
+			"sid": 197654517769384
+		}
+	],
+	"sid": 899268588836115
+}

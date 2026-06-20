@@ -1,0 +1,39 @@
+{
+	"name": "Npc34",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-touched-object",
+					"objectClass": "Touch",
+					"sid": 961160127426042,
+					"parameters": {
+						"object": "Next",
+						"type": "start"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 633557270891158,
+					"parameters": {
+						"layout": "Labirin"
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 504454193755380,
+					"parameters": {
+						"tag": "\"npc34\""
+					}
+				}
+			],
+			"sid": 892331597033410
+		}
+	],
+	"sid": 678883686459035
+}
